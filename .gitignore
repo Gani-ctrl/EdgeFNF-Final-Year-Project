@@ -1,0 +1,17 @@
+# Python virtual environments
+edge_backend/venv/
+edge_backend/venv311/
+
+# Models
+edge_backend/app/models/
+
+# Datasets
+dataset/processed/Fake.csv
+dataset/processed/True.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
